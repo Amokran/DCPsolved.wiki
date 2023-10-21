@@ -10,9 +10,9 @@ Anyway, I might use some module here and there for auxiliary tasks that don't be
 
 The solutions subfolder would be ennumerated as follows:
 
-[Problem Name] A - The fisrt solution I wrote. Might be not supper efficient.
-[Problem Name] B - Solution which uses native or third party modules to get the job done
-[Problem Name] C - Solution applying **mathemathical concepts and advanced operations** in exchange for code complexity.
-[Problem Name] D - (Other, see Readme), 
+- [Problem Name] A - The fisrt solution I wrote. Might be not supper efficient.
+- [Problem Name] B - Solution which uses native or third party modules to get the job done
+- [Problem Name] C - Solution applying **mathemathical concepts and advanced operations** in exchange for code complexity.
+- [Problem Name] D - (Other, see Readme), 
 
 Hope you like it.
